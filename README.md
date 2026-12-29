@@ -8,7 +8,7 @@
 
 ![Website](https://img.shields.io/badge/Website-vdol.cn-orange)
 ![Focus](https://img.shields.io/badge/Focus-Private%20Domain%20Live-blue)
-![Tech](https://img.shields.io/badge/Tech-Go%20%7C%20Kubernetes%20%7C%20NATS%20%7C%20Flutter%20%7C%20OpenAPI-green)
+![Tech](https://img.shields.io/badge/Tech-Go%20%7C%20Microservices%20%7C%20Kubernetes%20%7C%20Service%20Mesh%20%7C%20Flutter-green)
 
 [官网](https://vdol.cn) · [在线体验](https://vdol.cn) · [商务合作](mailto:info@vdol.cn) · 电话：187-2930-2276
 
@@ -245,10 +245,12 @@
 
 ### 16. 平台与技术能力
 
-- 云原生 Go 核心架构，结合 Node.js 多语言协作与多服务协同
-- Kubernetes 容器编排与弹性扩展
-- NATS / NATS Stream 消息与事件驱动
-- 多端体系：Flutter + Web / H5 / 小程序
+- 云原生 Go 核心架构，结合 Node.js、TypeScript 多语言协作与多服务协同
+- 微服务架构、API 网关、gRPC、RESTful API 与 Service Mesh（Istio / Linkerd）
+- Kubernetes（K8s）容器编排、Docker 与弹性扩展
+- NATS / NATS Stream 与 Kafka 消息驱动、事件流处理
+- 多端体系：Flutter（Android / iOS）、Web / H5 / 小程序
+- 前端与 UI：Vue 3、Naive UI、Tailwind CSS、Pinia、Vite
 - 开放平台：OpenAPI 规范、事件回调、HMAC 签名鉴权
 - 多租户隔离与细粒度权限体系
 - 高并发实时通信与大规模在线承载能力
@@ -257,11 +259,11 @@
 - 每日对账、异常检测与自动补偿机制
 - 媒体处理与加速：多码率自适应、云端转码、录制回放与内容分发
 - 对象存储直传与租户级资源隔离
-- 弹性伸缩、限流降级、故障隔离与灰度发布
-- 全链路监控、日志、指标与告警体系
+- 弹性伸缩、限流降级、故障隔离、灰度发布与 Serverless 演进
+- 全链路可观测：Prometheus、Grafana、OpenTelemetry、指标日志与告警联动
 - 动态配置与多环境发布管理
-- 安全合规：认证鉴权、签名校验、敏感信息脱敏与审计
-- 面向 AI 原生、云原生与实时数据智能的持续演进能力
+- 安全合规：认证鉴权、签名校验、数据脱敏、Zero-Trust 与审计
+- 面向 AI 原生、大模型与智能 Agent、实时数据智能的持续演进能力
 ## 技术亮点
 
 > 技术不只是支撑功能，而是把私域经营中最难的事变成产品能力：锁得住客、扛得住场、算得清账、接得进系统。
@@ -279,16 +281,16 @@
 
 ## 技术栈与能力标签
 
-- **后端核心**：Go（云原生）
-- **多语言协作**：Node.js
-- **实时与消息**：NATS / NATS Stream 事件驱动
-- **容器与编排**：Kubernetes（K8s）云原生部署与弹性伸缩
-- **多端技术**：Flutter（Android / iOS）、Web / H5 / 小程序
-- **开放平台**：OpenAPI 规范、事件回调、HMAC 签名鉴权
-- **数据与媒体**：多级缓存、媒体处理与加速、分布式任务调度、全链路可观测
-- **长期演进方向（探索与规划）**：AI 原生、Serverless 弹性、Service Mesh、实时湖仓、多模态内容处理、Zero-Trust 安全
+- **核心语言**：Go（云原生后端）、Node.js（服务与工具链）、TypeScript
+- **微服务与云原生**：微服务架构、API 网关、gRPC、RESTful API、OpenAPI、Kubernetes（K8s）、Docker、Service Mesh（Istio / Linkerd）、Serverless
+- **前端与 UI**：Vue 3、Naive UI、Tailwind CSS、Pinia、Vite、TypeScript；Flutter（Android / iOS）、H5、小程序
+- **消息与实时通信**：NATS / NATS Stream、Kafka、WebSocket / SSE
+- **数据与存储**：MySQL、Redis、对象存储、多级缓存、内容分发、数据仓库
+- **安全与合规**：HMAC 签名鉴权、OAuth 2.0、JWT、Zero-Trust、数据脱敏与审计
+- **可观测与工程化**：Prometheus、Grafana、OpenTelemetry、CI/CD、灰度发布、全链路监控告警
+- **长期演进方向（探索与规划）**：AI 原生、大模型与智能 Agent、多模态内容处理、实时湖仓一体、边缘计算
 
-`云原生` · `Go` · `Node.js` · `NATS / NATS Stream` · `Kubernetes` · `Flutter` · `OpenAPI` · `HMAC` · `事件驱动` · `多租户` · `高并发` · `全链路可观测`
+`云原生` · `Go` · `Node.js` · `TypeScript` · `微服务` · `Service Mesh` · `Kubernetes` · `NATS / NATS Stream` · `Kafka` · `Flutter` · `Vue 3` · `Naive UI` · `Tailwind CSS` · `OpenAPI` · `gRPC` · `HMAC` · `AI 原生`
 
 ## 开源计划
 
