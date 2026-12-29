@@ -8,7 +8,7 @@
 
 ![Website](https://img.shields.io/badge/Website-vdol.cn-orange)
 ![Focus](https://img.shields.io/badge/Focus-Private%20Domain%20Live-blue)
-![Tech](https://img.shields.io/badge/Tech-Cloud%20Native%20%7C%20Realtime%20%7C%20Event--Driven-green)
+![Tech](https://img.shields.io/badge/Tech-Go%20%7C%20Kubernetes%20%7C%20NATS%20%7C%20Flutter%20%7C%20OpenAPI-green)
 
 [官网](https://vdol.cn) · [在线体验](https://vdol.cn) · [商务合作](mailto:info@vdol.cn) · 电话：187-2930-2276
 
@@ -238,18 +238,21 @@
 - 管理后台 Web
 - 商户移动端 H5（团长 / 经销商 / 门店：分享、数据、券核销、收益提现、开通收款）
 - C 端学习 H5（微信内打开）
-- C 端 App（Android / iOS 等多端）
+- C 端 App（Flutter，Android / iOS 等多端）
 - 多邻客小程序会员入口
 - 实时通信服务、媒体处理服务、分布式任务调度服务
 - 桌面快捷方式与添加到桌面入口
 
 ### 16. 平台与技术能力
 
-- 云原生架构，支持多服务协同与弹性扩展
+- 云原生 Go 核心架构，结合 Node.js 多语言协作与多服务协同
+- Kubernetes 容器编排与弹性扩展
+- NATS / NATS Stream 消息与事件驱动
+- 多端体系：Flutter + Web / H5 / 小程序
+- 开放平台：OpenAPI 规范、事件回调、HMAC 签名鉴权
 - 多租户隔离与细粒度权限体系
 - 高并发实时通信与大规模在线承载能力
-- 分布式缓存、消息驱动与异步任务编排
-- 热点流量削峰、异步化与流量治理
+- 分布式缓存、异步任务编排与流量治理
 - 幂等设计与全链路账务一致性保障
 - 每日对账、异常检测与自动补偿机制
 - 媒体处理与加速：多码率自适应、云端转码、录制回放与内容分发
@@ -274,11 +277,18 @@
 
 > 更完整的技术标签、架构分层与设计模式清单见 [TECH_ARCHITECTURE.md](https://github.com/weiduole/weiduole/blob/main/TECH_ARCHITECTURE.md)
 
-## 技术能力标签
+## 技术栈与能力标签
 
-`云原生` · `分布式架构` · `实时通信` · `事件驱动` · `高并发` · `多租户` · `媒体处理` · `数据智能` · `开放平台` · `全链路可观测`
+- **后端核心**：Go（云原生）
+- **多语言协作**：Node.js
+- **实时与消息**：NATS / NATS Stream 事件驱动
+- **容器与编排**：Kubernetes（K8s）云原生部署与弹性伸缩
+- **多端技术**：Flutter（Android / iOS）、Web / H5 / 小程序
+- **开放平台**：OpenAPI 规范、事件回调、HMAC 签名鉴权
+- **数据与媒体**：多级缓存、媒体处理与加速、分布式任务调度、全链路可观测
+- **长期演进方向（探索与规划）**：AI 原生、Serverless 弹性、Service Mesh、实时湖仓、多模态内容处理、Zero-Trust 安全
 
-> 长期演进方向（探索与规划）：AI 原生、Serverless 弹性、Service Mesh、实时湖仓、多模态内容处理、Zero-Trust 安全。
+`云原生` · `Go` · `Node.js` · `NATS / NATS Stream` · `Kubernetes` · `Flutter` · `OpenAPI` · `HMAC` · `事件驱动` · `多租户` · `高并发` · `全链路可观测`
 
 ## 开源计划
 
