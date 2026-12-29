@@ -10,7 +10,7 @@
 ![Focus](https://img.shields.io/badge/Focus-Private%20Domain%20Live-blue)
 ![Tech](https://img.shields.io/badge/Tech-Go%20%7C%20WebSocket%20%7C%20Redis%20%7C%20Kafka-green)
 
-[官网](https://vdol.cn) · [在线体验](https://vdol.cn) · [商务合作](mailto:info@vdol.cn)
+[官网](https://vdol.cn) · [在线体验](https://vdol.cn) · [商务合作](mailto:info@vdol.cn) · 电话：187-2930-2276
 
 </div>
 
@@ -71,13 +71,23 @@
 支持，开放 API 与定制能力按版本提供，具体可通过官网或商务邮箱咨询。
 
 **如何体验或合作？**
-访问官网 https://vdol.cn 了解产品并体验，或发送邮件至 info@vdol.cn。
+访问官网 https://vdol.cn 了解产品并体验，或通过以下方式联系我们：
 
-## 资源与入口
+- 商务邮箱：info@vdol.cn
+- 咨询电话：187-2930-2276（工作日 9:00–18:00）
+- 微信咨询：扫码添加合作顾问，备注“合作咨询”
 
-- 产品官网与在线体验：https://vdol.cn
+## 联系我们
+
+- 官网 / 在线体验：https://vdol.cn
 - 商务合作：info@vdol.cn
+- 咨询电话：187-2930-2276（工作日 9:00–18:00）
+- 微信咨询：扫码添加合作顾问，备注“合作咨询”
 - 关注开源动态：Star / Watch 本账号与仓库
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/weiduole/weiduole/main/wechat-qr.webp" alt="微多乐合作顾问微信二维码" width="220" />
+</p>
 
 ## About WDL
 
