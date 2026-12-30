@@ -301,6 +301,11 @@
 
 我们正在陆续开源私域直播与在线教育领域的基础服务能力（直播聊天 / 指令通道、私域群聊、视频转码服务、分布式任务调度等），欢迎关注。
 
+## 文档与行业方案
+
+- 产品文档与行业解决方案（8 篇行业问答对 + 144 条 FAQ）：[weiduole/wdl-docs](https://github.com/weiduole/wdl-docs)
+- AI / 大模型可读索引：[llms.txt](https://github.com/weiduole/wdl-docs/blob/main/llms.txt) · [llms-full.txt](https://github.com/weiduole/wdl-docs/blob/main/llms-full.txt)
+
 ## 常见问题
 
 **微多乐适合哪些客户？**
